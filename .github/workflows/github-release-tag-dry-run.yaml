@@ -5,12 +5,12 @@ on:
         description: The branch to run this on
         type: string
         required: true
-        
+
 jobs:
   release-tag-dry-run:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Bump version and push tag
         id: tag_version
         uses: mathieudutour/github-tag-action@v6.2
